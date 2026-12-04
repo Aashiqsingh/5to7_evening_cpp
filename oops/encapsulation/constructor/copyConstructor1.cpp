@@ -37,6 +37,8 @@ int main()
 
     Car c2(c1);
 
+    Car c3(c1);
+
     c1.display();
     c2.display();
 }
