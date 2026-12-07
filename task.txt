@@ -49,3 +49,29 @@ Requirements:
    - Marks 75–89: Grade B
    - Marks 50–74: Grade C
    - Below 50: Fail
+
+
+
+
+
+Create a class named MobileRecharge to manage a customer's mobile balance, recharge and call charges.
+Private Data Members
+- mobileNumber (string)
+- customerName (string)
+- balance (double)
+Public Methods
+Method	Description
+setDetails()	Set customer details and initial balance.
+recharge()	Add money to the current balance.
+makeCall()	Deduct call charges based on call duration.
+checkBalance()	Return the current balance.
+displayDetails()	Display customer information.
+
+Conditions
+- Mobile number must contain exactly 10 digits.
+- Initial balance cannot be negative.
+- Minimum recharge amount is ₹10.
+- Call charges are ₹2 per minute.
+- Call duration must be greater than zero.
+- If the balance is insufficient, display an error message.
+- All data members must be accessed through public methods only.
