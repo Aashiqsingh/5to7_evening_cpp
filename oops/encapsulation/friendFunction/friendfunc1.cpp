@@ -12,7 +12,7 @@ class Test{
 
 };
 
-void demo2(Test t)
+void demo(Test t)
 {
     cout<<"demo2 = "<<t.a<<endl;
 }
@@ -25,7 +25,7 @@ int main()
     // t.a = 19;
 
     demo(t);
-    demo2(t);
+    // demo2(t);
 }
 
 void demo(Test x)

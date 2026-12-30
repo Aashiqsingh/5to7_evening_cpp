@@ -34,6 +34,7 @@ void Employee::getDetails()
 
 int main()
 {
+    Employee e1,e2,e3,e4;
     Employee e[4];
 
     for(int i=0;i<4;i++)

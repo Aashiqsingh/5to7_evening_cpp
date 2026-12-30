@@ -1,6 +1,18 @@
 OOPS --> Object oriented programming language.
 
 
+4 pillars
+1. Encapsulation
+2. Inheritance
+    - 
+3. Polymorphism
+    - poly + morphism
+    - many forms
+    - compile time polymorphism
+    - run time polymorphism
+4. Abstraction
+ - hiding implement details and display only essentials details to user.
+
 
 
 h.w 
