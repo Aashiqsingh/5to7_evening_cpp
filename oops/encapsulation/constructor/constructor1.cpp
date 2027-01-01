@@ -21,15 +21,8 @@ class Demo{
 
 };
 
-
 int main()
 {
     Demo d;
-    cout<<d.a;
-
-
-
-    Demo Demo;
-
+    cout<<"value of a = "<<d.a<<endl;
 }
-// There are three typ

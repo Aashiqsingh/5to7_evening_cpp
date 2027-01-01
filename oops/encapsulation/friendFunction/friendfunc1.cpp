@@ -17,6 +17,11 @@ void demo(Test t)
     cout<<"demo2 = "<<t.a<<endl;
 }
 
+void test(Test t)
+{
+    cout<<"test = "<<t.a<<endl;
+}
+
 
 
 int main()

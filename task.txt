@@ -65,6 +65,8 @@ setDetails()	Set customer details and initial balance.
 recharge()	Add money to the current balance.
 makeCall()	Deduct call charges based on call duration.
 checkBalance()	Return the current balance.
+
+
 displayDetails()	Display customer information.
 
 Conditions
@@ -75,3 +77,49 @@ Conditions
 - Call duration must be greater than zero.
 - If the balance is insufficient, display an error message.
 - All data members must be accessed through public methods only.
+
+
+////////////////////
+
+
+
+Task 1 – Student Result System 
+Create a base class Student and a derived class Result.
+
+Base class – Student
+- Roll number
+- Student name
+- Age
+- getStudent() method
+Derived class – Result
+- Marks of 3 subjects (out of 100 each)
+- Calculate total and percentage.
+- Display all student details with the result.
+
+Task 2 – Employee Salary System
+Create a base class Employee and a derived class Salary.
+
+Base class – Employee
+- Employee ID
+- Employee name
+- Basic salary
+Derived class – Salary
+- HRA = 20% of basic salary
+- DA = 10% of basic salary
+- PF = 12% of basic salary
+- Calculate net salary.
+
+
+Task 3 – Product Billing System 
+Create a base class Product and a derived class Bill.
+
+Base class – Product
+- Product ID
+- Product name
+- Price
+- Quantity
+Derived class – Bill
+- Calculate total amount.
+- Apply discount according to the following conditions.
+- Apply 18% GST after discount.
+- Calculate final payable amount.
