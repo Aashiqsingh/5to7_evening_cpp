@@ -123,3 +123,10 @@ Derived class – Bill
 - Apply discount according to the following conditions.
 - Apply 18% GST after discount.
 - Calculate final payable amount.
+
+| Total amount | Discount |
+|---|---:|
+| Below 1000 | 0% |
+| 1000 to below 5000 | 5% |
+| 5000 to below 10000 | 10% |
+| 10000 and above | 15% |
